@@ -1,11 +1,48 @@
 [
  {
   "date": "2026-12-18",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-18-mid.jpg"
+  ],
+  "caption": "Clock off properly tonight. You've earned it. Which one are you doing first? 👇\n\n#headoffice #fridayfeeling #mensmentalhealth"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-18-story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "date": "2026-12-18",
   "type": "image",
   "files": [
    "2026-12-18.jpg"
   ],
-  "caption": "How many did you tick today? 👀 Drop your number below. Small wins add up, and Head Office has a whole bingo card of them. Link in bio.\n\n#headoffice #smallwins #happyfriday"
+  "caption": "How many did you tick today? 👀 Drop your number below. Small wins add up, and Head Office has a whole bingo card of them. Link in bio.\n\n#headoffice #smallwins #happyfriday",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-19-mid.jpg"
+  ],
+  "caption": "Keep it simple this weekend. Fresh air, real food, a laugh with your mates. That's the whole plan.\n\n#headoffice #weekend #mensmentalhealth"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-19-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-19",
@@ -13,7 +50,26 @@
   "files": [
    "2026-12-19.mp4"
   ],
-  "caption": "Every single time 😂 Tag the one you train with. Low day? Head Office plans a session around how you're feeling. Link in bio.\n\n#headoffice #gymhumour #mensmentalhealth"
+  "caption": "Every single time 😂 Tag the one you train with. Low day? Head Office plans a session around how you're feeling. Link in bio.\n\n#headoffice #gymhumour #mensmentalhealth",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-20-mid.jpg"
+  ],
+  "caption": "30 minutes tonight and Monday feels a lot lighter. Save this for every Sunday.\n\n#headoffice #sundayreset #mensmentalhealth"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-20-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-20",
@@ -21,7 +77,26 @@
   "files": [
    "2026-12-20.mp4"
   ],
-  "caption": "What's your number 1? 👇 Send this to the mate who needs a brew and a chat. Head Office, link in bio.\n\n#headoffice #mensmentalhealth #brew"
+  "caption": "What's your number 1? 👇 Send this to the mate who needs a brew and a chat. Head Office, link in bio.\n\n#headoffice #mensmentalhealth #brew",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-21-mid.jpg"
+  ],
+  "caption": "Big week. Everyone's busy looking after everyone else. Make sure you're on your own list too.\n\n#headoffice #christmas #mensmentalhealth"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-21-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-21",
@@ -29,7 +104,26 @@
   "files": [
    "2026-12-21.mp4"
   ],
-  "caption": "Which one's your house? 😅 Send it to the family group chat.\n\n#headoffice #christmas #relatable"
+  "caption": "Which one's your house? 😅 Send it to the family group chat.\n\n#headoffice #christmas #relatable",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-22-mid.jpg"
+  ],
+  "caption": "Learn the language. If your mate says he's alright, ask him again. Send this to the group chat.\n\n#headoffice #mensmentalhealth #itsokaytotalk"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-22-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-22",
@@ -43,7 +137,26 @@
    "2026-12-22-6.jpg",
    "2026-12-22-7.jpg"
   ],
-  "caption": "Save this and check in with yourself honestly. If it's more than a couple, talk to someone. 30 seconds a day in Head Office, link in bio.\n\n#mensmentalhealth #headoffice #checkin"
+  "caption": "Save this and check in with yourself honestly. If it's more than a couple, talk to someone. 30 seconds a day in Head Office, link in bio.\n\n#mensmentalhealth #headoffice #checkin",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-23-mid.jpg"
+  ],
+  "caption": "Last minute shopping? Keep your head. List, budget, one shop, done. Nobody needs a 4th candle.\n\n#headoffice #christmasshopping #relatable"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-23-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-23",
@@ -51,7 +164,26 @@
   "files": [
    "2026-12-23.jpg"
   ],
-  "caption": "Family stuff, money, missing someone, being on your own. If this week feels heavy, you're not weird and you're not on your own. Samaritans are on 116 123, free, every day including Christmas. Head Office is there too. Link in bio.\n\n#mensmentalhealth #christmas #headoffice"
+  "caption": "Family stuff, money, missing someone, being on your own. If this week feels heavy, you're not weird and you're not on your own. Samaritans are on 116 123, free, every day including Christmas. Head Office is there too. Link in bio.\n\n#mensmentalhealth #christmas #headoffice",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-24-mid.jpg"
+  ],
+  "caption": "The important stuff for tonight. How many have you ticked? 🎄\n\n#headoffice #christmaseve #mensmentalhealth"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-24-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-24",
@@ -59,7 +191,26 @@
   "files": [
    "2026-12-24.mp4"
   ],
-  "caption": "Save this for tomorrow. Family getting a bit much? You're allowed to step out for a minute. 20 seconds, four breaths, then go back in.\n\n#headoffice #breathe #mensmentalhealth"
+  "caption": "Save this for tomorrow. Family getting a bit much? You're allowed to step out for a minute. 20 seconds, four breaths, then go back in.\n\n#headoffice #breathe #mensmentalhealth",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-25-mid.jpg"
+  ],
+  "caption": "Merry Christmas from Head Office. Eat well, laugh loads, and text the mate who's on his own today. 🤍\n\n#headoffice #merrychristmas"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-25-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-25",
@@ -68,7 +219,26 @@
    "2026-12-25-1.jpg",
    "2026-12-25-2.jpg"
   ],
-  "caption": "Merry Christmas from Head Office. Whatever today looks like for you, look after yourself. If it's a hard one, swipe for people you can talk to today. 🤍\n\n#mensmentalhealth #headoffice"
+  "caption": "Merry Christmas from Head Office. Whatever today looks like for you, look after yourself. If it's a hard one, swipe for people you can talk to today. 🤍\n\n#mensmentalhealth #headoffice",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-26-mid.jpg"
+  ],
+  "caption": "The official leftovers league. Fight us in the comments 😂 Then get your walk in.\n\n#headoffice #boxingday #leftovers"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-26-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-26",
@@ -76,7 +246,26 @@
   "files": [
    "2026-12-26.mp4"
   ],
-  "caption": "Best thing you'll do all Boxing Day. Coat on, phone down, 20 minutes outside. Plan a walk in the Move tab, link in bio.\n\n#headoffice #walk #mensmentalhealth"
+  "caption": "Best thing you'll do all Boxing Day. Coat on, phone down, 20 minutes outside. Plan a walk in the Move tab, link in bio.\n\n#headoffice #walk #mensmentalhealth",
+  "slot": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "midday",
+  "type": "image",
+  "files": [
+   "2026-12-27-mid.jpg"
+  ],
+  "caption": "Whatever this year threw at you, you're still here. Be proud of that. 🤍\n\n#headoffice #mensmentalhealth #endofyear"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "midday",
+  "type": "story",
+  "files": [
+   "2026-12-27-story.jpg"
+  ],
+  "caption": ""
  },
  {
   "date": "2026-12-27",
@@ -90,6 +279,7 @@
    "2026-12-27-6.jpg",
    "2026-12-27-7.jpg"
   ],
-  "caption": "Save this one for the rest of the holidays. Drink, money, family, being on your own, sleep. Small things that make a big difference. Fresh bingo card in Head Office tomorrow. Link in bio.\n\n#mensmentalhealth #headoffice #christmas"
+  "caption": "Save this one for the rest of the holidays. Drink, money, family, being on your own, sleep. Small things that make a big difference. Fresh bingo card in Head Office tomorrow. Link in bio.\n\n#mensmentalhealth #headoffice #christmas",
+  "slot": "evening"
  }
 ]
