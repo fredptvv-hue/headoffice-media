@@ -21,13 +21,14 @@ Optimise for shares and saves: "send this to your mate" posts, relatable humour,
 Two posts a day plus one story: midday (12:13) and evening (18:43), both slot entries in schedule.json.
 schedule.json entries: {"date":"YYYY-MM-DD","slot":"midday"|"evening","type":"image"|"carousel"|"reel"|"story","files":[...],"caption":"..."}
 Files live in posts/ and are served from https://fredptvv-hue.github.io/headoffice-media/posts/
-Reels: 1080x1920, 30fps, H.264, lofi.wav muxed in (0.5s fade in, 1.5s fade out). Stories: 1080x1920 jpg named YYYY-MM-DD-story.jpg.
+Reels: 1080x1920, 30fps, H.264, one of afro.wav, house.wav, hiphop.wav (or calm.wav for serious posts) muxed in (0.5s fade in, 1.5s fade out). Stories: 1080x1920 jpg named YYYY-MM-DD-story.jpg.
 
 ## Tools
 - tools/images_and_stories.py, tools/carousels.py: quote cards, carousels, stories (PIL).
 - tools/reels.py, tools/fun_reels.py: stick figure reels.
 - tools/skit.py, tools/skit_more.py: Dave episodes (run with an episode number).
 - tools/music/gen.py: makes lofi.wav and calm.wav (run inside tools/music).
+- tools/music/beats.py: makes afro.wav (Afrobeats), house.wav and hiphop.wav (rap beat). Rotate these for most reels and stories. Keep calm.wav for anything serious or about crisis. All music is original, never use real songs.
 Copy and adapt an existing scene rather than starting from nothing. Always render a contact sheet and look at it before encoding.
 
 ## Weekly run checklist
